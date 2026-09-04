@@ -1,0 +1,9 @@
+# This file ensures the data directory is tracked by git
+# Place your GROMACS input files here:
+# - md_0_1_processed.xtc
+# - md_0_1.tpr  
+# - md_topol.pdb
+#
+# Organize by system:
+# data/CPPF+alpha/
+# data/CPPF+beta/
